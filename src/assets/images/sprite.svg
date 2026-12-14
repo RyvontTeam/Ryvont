@@ -1,0 +1,11 @@
+<!-- Copyright (c) 2026 Ryvont. All rights reserved. This code is the proprietary property of Ryvont. Unauthorized copying or distribution is prohibited. -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <!-- Ryvont sprite: copy + close glyphs for chat icons. -->
+  <symbol id="copy" viewBox="0 0 24 24">
+    <rect x="9" y="9" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/>
+    <rect x="3" y="3" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/>
+  </symbol>
+  <symbol id="close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+</svg>
